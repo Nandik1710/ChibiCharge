@@ -1,0 +1,42 @@
+# Android Studio, Kotlin and Gradle
+.idea/
+*.iml
+.gradle/
+.kotlin/
+build/
+.cxx/
+.externalNativeBuild/
+captures/
+local.properties
+*.log
+.DS_Store
+
+# Signing and local configuration
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.der
+*.crt
+*.kts.local
+*signing*.properties
+*keystore*.properties
+key.properties
+secrets.properties
+.env
+.env.*
+google-services.json
+*credentials*.json
+secrets/
+
+# Local exports and original reference material
+/dist/
+/References/
+app/release/
+*.apk
+*.aab
+*.idsig
+*.apks
+*.hprof
