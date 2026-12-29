@@ -1,5 +1,9 @@
 # ChibiCharge
 
+[![Download the latest signed Android APK](docs/download.svg)](https://github.com/Nandik1710/ChibiCharge/releases/latest/download/ChibiCharge-release.apk)
+
+**Android 9 or newer** · [Release notes and SHA-256 checksum](https://github.com/Nandik1710/ChibiCharge/releases/latest)
+
 ChibiCharge puts a tiny character above a live battery gauge. Kid Goku snacks on meat while charging, Kid Naruto eats ramen, and both fall asleep below 10%. Choose a character, position the sticker, then carry on using your phone.
 
 **Android 9+ · Kotlin · Jetpack Compose · Native Canvas · Fully offline**
@@ -28,18 +32,24 @@ Captured on an Android 14 emulator. In Preview, the small sticker at the top rig
 
 Full takes priority over charging. When the phone pauses charging, the sticker returns to the current percentage band.
 
-## Install and use
+## Install on Android
 
-1. Open the directory containing settings.gradle.kts in Android Studio. Keep the existing wrapper, bundled JDK and version catalog. Install SDK Platform 36.1 and required build tools. Dependency downloads may require internet on the development PC. The APK runs offline.
-2. Select an emulator or your Android device and run **app**. To sideload a local build, copy `app/build/outputs/apk/debug/app-debug.apk` to your phone and open it in Files. An existing build signed by a different key cannot be updated in place.
-3. On Home tap **Overlay access**, choose ChibiCharge from Android's list, allow display over other apps, return and switch on **Floating overlay**. Notification permission is optional. Allow it for quick access to Stop overlay. Otherwise stop from Home or Settings.
-4. Choose **Heroes**, tap a character and apply it. **Style** adjusts size, distances from the right and top edges as a percentage of available travel, opacity, colour, labels, motion and landscape visibility. Release each slider to save. Reset affects style only.
-5. **Preview** is isolated from the live overlay. Change level, charging or hero, tap Full or run the ten-second sequence. The preview always shows artwork and numbers. Leaving the screen cancels the demo. The sticker continues using actual device readings.
-6. **Settings** offers a static saver mode and optional boot restoration. System Battery Saver disables reactions too. Boot restoration is off by default and only attempted for a previously enabled overlay with access. Android can refuse background starts. Re-enable manually after a force-stop or OS termination. Removing the task from Recents does not itself stop the service.
+1. Tap **Download Android APK** on your phone. Open `ChibiCharge-release.apk` from Downloads.
+2. If Android asks, allow installation from the browser or file manager you used. Tap **Install**, then turn that permission back off.
+3. Open ChibiCharge and follow the steps below. No Android Studio or computer is required.
+
+If you installed a debug build from Android Studio, Android may reject the update because the signatures differ. Uninstalling that build clears your settings. Save your preferred values first.
+
+## Use the overlay
+
+1. On Home tap **Overlay access**, choose ChibiCharge from Android's list, allow display over other apps, return and switch on **Floating overlay**. Notification permission is optional. Allow it for quick access to Stop overlay. Otherwise stop from Home or Settings.
+2. Choose **Heroes**, tap a character and apply it. **Style** adjusts size, distances from the right and top edges as a percentage of available travel, opacity, colour, labels, motion and landscape visibility. Release each slider to save. Reset affects style only.
+3. **Preview** is isolated from the live overlay. Change level, charging or hero, tap Full or run the ten-second sequence. The preview always shows artwork and numbers. Leaving the screen cancels the demo. The sticker continues using actual device readings.
+4. **Settings** offers a static saver mode and optional boot restoration. System Battery Saver disables reactions too. Boot restoration is off by default and only attempted for a previously enabled overlay with access. Android can refuse background starts. Re-enable manually after a force-stop or OS termination. Removing the task from Recents does not itself stop the service.
 
 ## Build
 
-Clone the source and open the project root in Android Studio.
+Clone the source and open the project root in Android Studio. Install SDK Platform 36.1 and the required build tools. Select an emulator or Android device and run **app**. Gradle may need internet for dependency downloads. The installed app runs offline.
 
 ```sh
 git clone https://github.com/Nandik1710/ChibiCharge.git
